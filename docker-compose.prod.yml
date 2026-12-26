@@ -141,7 +141,10 @@ services:
       - clawix-internal
 
   clawix-browser:
-    image: ghcr.io/browserless/chromium:latest
+    # Pinned: browserless supports only the latest five Playwright minors, so
+    # this tag must match packages/api playwright-core (1.66.1). v2.68.0 ships
+    # Playwright 1.62-1.66 and Node 26.15.1. Upgrade both together, never :latest.
+    image: ghcr.io/browserless/chromium:v2.68.0
     container_name: clawix-browser
     restart: unless-stopped
     user: '1000:1000'
@@ -188,7 +191,9 @@ services:
     # depth still comes from: non-root devpi-server runtime, isolated
     # Docker network, read-only allowlist mount, devpi listening only on
     # 127.0.0.1 (nginx is the only external entry point).
-    mem_limit: 512m
+    # 1g: 512m was not enough for devpi under load in production (raised on
+    # the live server before the fork; recorded here in v1.1.0).
+    mem_limit: 1g
     cpus: 1.0
     pids_limit: 200
     environment:

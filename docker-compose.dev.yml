@@ -187,7 +187,8 @@ services:
       start_period: 30s
 
   clawix-browser:
-    image: ghcr.io/browserless/chromium:latest
+    # Pinned to match packages/api playwright-core; see docker-compose.prod.yml.
+    image: ghcr.io/browserless/chromium:v2.68.0
     container_name: clawix-browser
     restart: unless-stopped
     user: '1000:1000'
