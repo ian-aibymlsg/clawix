@@ -6,10 +6,12 @@ Releases are tagged `vX.Y.Z`; tags are protected and every change goes through a
 ## v1.1.0 — 2026-12-26
 
 ### Added
+
 - `LICENSE` (MIT). The README has always declared the MIT licence, but the file it linked to was missing.
 - This changelog.
 
 ### Changed
+
 - Browser: `playwright-core` pinned to exactly `1.66.1` (was `^1.59.1`), and the Browserless sidecar pinned to
   `ghcr.io/browserless/chromium:v2.68.0` (was `:latest`) in both compose files. Browserless supports only the
   latest five Playwright minor versions; pulling `:latest` on 2026-12-26 dropped support for 1.59 and broke
@@ -19,6 +21,7 @@ Releases are tagged `vX.Y.Z`; tags are protected and every change goes through a
   with no untracked local changes.
 
 ### Upgrade notes
+
 - Rebuild the `api` image, then `docker compose pull clawix-browser` and recreate `api` and `clawix-browser`.
 - Recreate `clawix-pypi-proxy` to apply the new memory limit (it is already 1g on the production server).
 
