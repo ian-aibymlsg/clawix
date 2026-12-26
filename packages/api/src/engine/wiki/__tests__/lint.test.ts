@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import { runLintChecks, ALL_CHECKS, type LintCheck } from '../lint.js';
 
 // ── Test fixtures ────────────────────────────────────────────────────────────
@@ -68,6 +68,16 @@ describe('runLintChecks', () => {
   });
 
   describe('stale-claims', () => {
+    // The fixtures assume "today" is 2026-05-18 (see STALE_DATE). Freeze the
+    // clock so the 180-day window doesn't drift and fail as real time passes.
+    beforeEach(() => {
+      vi.useFakeTimers({ toFake: ['Date'] });
+      vi.setSystemTime(new Date('2026-05-18T00:00:00Z'));
+    });
+    afterEach(() => {
+      vi.useRealTimers();
+    });
+
     it('flags pages older than 180 days that contain date-like markers', async () => {
       const pages = pagesRepo([
         page({
