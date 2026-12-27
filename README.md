@@ -7,9 +7,9 @@
   </p>
   <p align="center">
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License"></a>
-    <a href="https://github.com/ClawixAI/clawix/stargazers"><img src="https://img.shields.io/github/stars/ClawixAI/clawix?style=flat-square" alt="Stars"></a>
-    <a href="https://github.com/ClawixAI/clawix/issues"><img src="https://img.shields.io/github/issues/ClawixAI/clawix?style=flat-square" alt="Issues"></a>
-    <a href="https://github.com/ClawixAI/clawix/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
+    <a href="https://github.com/ian-aibymlsg/clawix/stargazers"><img src="https://img.shields.io/github/stars/ian-aibymlsg/clawix?style=flat-square" alt="Stars"></a>
+    <a href="https://github.com/ian-aibymlsg/clawix/issues"><img src="https://img.shields.io/github/issues/ian-aibymlsg/clawix?style=flat-square" alt="Issues"></a>
+    <a href="https://github.com/ian-aibymlsg/clawix/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
     <a href="package.json"><img src="https://img.shields.io/badge/node-%3E%3D20-brightgreen?style=flat-square" alt="Node.js"></a>
     <a href="package.json"><img src="https://img.shields.io/badge/TypeScript-5.7-blue?style=flat-square" alt="TypeScript"></a>
   </p>
@@ -130,13 +130,13 @@ Pluggable tools with approval workflows. Bundle built-in skills, create custom o
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/) (user-friendly platform for container management)
 - [Docker Compose](https://docs.docker.com/compose/install/) (included in Docker Desktop)
 
-> **Self-hosting in production?** Skip ahead to [Production Deployment](#production-deployment-first-run) — the installer handles `.env` generation, image builds, and bootstrap for you. The steps below are for local development.
+Clone this repository first. For production, follow [Production Deployment](#production-deployment-first-run) from the cloned directory. For local development, continue below.
 
 ### 1. Clone & Install
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/ClawixAI/clawix.git
+git clone https://github.com/ian-aibymlsg/clawix.git
 cd clawix
 
 # 2. Run the interactive installer
@@ -197,6 +197,8 @@ Two helper scripts wrap the full production flow:
 | `pnpm run update:clawix`  | Non-interactive rebuild + restart (use after `git pull` or config changes)  |
 
 ### First run
+
+From the repository directory, run the installer and select production mode. If you have not cloned the repository yet, use the clone command in [Quick Start](#quick-start) first.
 
 ```bash
 pnpm run install:clawix
@@ -421,7 +423,7 @@ pnpm run db:studio        # Open Prisma Studio (GUI)
 Contributions are welcome! Whether it's bug fixes, new features, documentation, or feedback -- we'd love your help.
 
 ```bash
-# Fork and clone
+# Fork ian-aibymlsg/clawix on GitHub, then clone your personal copy
 git clone https://github.com/YOUR_USERNAME/clawix.git
 cd clawix
 
@@ -451,18 +453,20 @@ git push origin feature/your-feature
 
 ## Community
 
-- **Issues** -- Report bugs or request features on the [issue tracker](https://github.com/ClawixAI/clawix/issues).
+- **Issues** -- Report bugs or request features on the [issue tracker](https://github.com/ian-aibymlsg/clawix/issues).
 - **Discord** -- Join our [Discord server](https://discord.gg/hFYA8basF2) to chat with the community. Basic rules: be nice, be respectful, and don't spam.
 
 ---
 
 ## Security
 
-If you discover a security vulnerability, please report it responsibly via [GitHub Security Advisories](https://github.com/ClawixAI/clawix/security/advisories) instead of using the public issue tracker.
+For a suspected vulnerability in this fork, [contact the team](https://clawix.asia/contact/) to arrange a private report. Keep sensitive details out of public issues.
 
 ---
 
 ## Acknowledgments
+
+This repository is a fork of [ClawixAI/clawix](https://github.com/ClawixAI/clawix). Thank you to the original Clawix developers and contributors for their work.
 
 Clawix builds on ideas from:
 
