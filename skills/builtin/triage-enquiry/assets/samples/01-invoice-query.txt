@@ -1,0 +1,6 @@
+source: web
+sender: Jane Lim
+organisation: Bluewave Retail Pte Ltd
+received_at: 2026-12-04T10:15:00+08:00
+---
+Hi, we received invoice INV-88213 but the quantity for the A4 paper looks wrong - we ordered 40 boxes, not 60. Could someone check and send a corrected invoice?

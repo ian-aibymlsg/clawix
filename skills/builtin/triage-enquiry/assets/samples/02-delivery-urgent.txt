@@ -1,0 +1,6 @@
+source: web
+sender: Daniel Koh
+organisation: Acme Logistics Pte Ltd
+received_at: 2026-12-04T10:20:00+08:00
+---
+URGENT - our order SO-55102 was due yesterday and our warehouse line has stopped working because the parts are missing. We need an update immediately.

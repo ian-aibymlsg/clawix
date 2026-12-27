@@ -3,6 +3,12 @@
 All notable changes to this fork of Clawix (github.com/ian-aibymlsg/clawix) are recorded here.
 Releases are tagged `vX.Y.Z`; tags are protected and every change goes through a pull request.
 
+## v1.2.0 — unreleased
+
+### Added
+
+- Built-in Triage Desk skills `triage-enquiry` and `slack-intake` under `skills/builtin/`, with their rules kit (script, rules, policy TRI-POL-001, examples and test samples). Skills are read-only for every agent; the kit is refreshed into the workspace at the start of each run, so workspace edits never persist. Organisation settings stay in the Triage Desk workspace, not in this public repository. See `docs/TRIAGE_DESK.md`.
+
 ## v1.1.0 — 2026-12-26
 
 ### Added

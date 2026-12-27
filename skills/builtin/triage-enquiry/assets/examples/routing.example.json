@@ -1,0 +1,35 @@
+{
+  "_note": "Paste each team's Clawix group ID (DevTools > Network > groups/mine > items[].groupId). Several teams may share one group. internal_slack_channel_id is the private Slack channel where that team receives new cases (phase 2).",
+  "teams": {
+    "finance": {
+      "name": "Finance",
+      "group_id": "PASTE_GROUP_ID_HERE",
+      "internal_slack_channel_id": "PASTE_SLACK_CHANNEL_ID"
+    },
+    "operations": {
+      "name": "Operations",
+      "group_id": "PASTE_GROUP_ID_HERE",
+      "internal_slack_channel_id": "PASTE_SLACK_CHANNEL_ID"
+    },
+    "customer_service": {
+      "name": "Customer Service",
+      "group_id": "PASTE_GROUP_ID_HERE",
+      "internal_slack_channel_id": "PASTE_SLACK_CHANNEL_ID"
+    },
+    "account_management": {
+      "name": "Account Management",
+      "group_id": "PASTE_GROUP_ID_HERE",
+      "internal_slack_channel_id": "PASTE_SLACK_CHANNEL_ID"
+    },
+    "procurement": {
+      "name": "Procurement",
+      "group_id": "PASTE_GROUP_ID_HERE",
+      "internal_slack_channel_id": "PASTE_SLACK_CHANNEL_ID"
+    }
+  },
+  "intake": {
+    "slack_intake_channel_id": "PASTE_SLACK_CHANNEL_ID",
+    "triage_desk_slack_user_id": "PASTE_SLACK_USER_ID",
+    "max_enquiries_per_run": 4
+  }
+}
