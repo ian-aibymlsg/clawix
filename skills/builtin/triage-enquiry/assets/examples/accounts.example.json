@@ -1,0 +1,29 @@
+{
+  "_note": "Known customers and vendors. Replace these samples with your own list. tier: strategic | standard. Matching ignores case, spaces and punctuation, and 'Pte Ltd' style suffixes.",
+  "accounts": [
+    {
+      "name": "Acme Logistics Pte Ltd",
+      "type": "customer",
+      "tier": "strategic",
+      "account_owner": "Account Management"
+    },
+    {
+      "name": "Bluewave Retail Pte Ltd",
+      "type": "customer",
+      "tier": "standard",
+      "account_owner": "Customer Service"
+    },
+    {
+      "name": "Meridian Office Supplies Pte Ltd",
+      "type": "vendor",
+      "tier": "standard",
+      "account_owner": "Procurement"
+    },
+    {
+      "name": "Harbourline Freight Pte Ltd",
+      "type": "vendor",
+      "tier": "strategic",
+      "account_owner": "Operations"
+    }
+  ]
+}

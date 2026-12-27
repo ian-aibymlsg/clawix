@@ -1,0 +1,6 @@
+source: web
+sender: Marcus Tan
+organisation: Meridian Office Supplies Pte Ltd
+received_at: 2026-12-04T10:40:00+08:00
+---
+When will invoice INV-2026-0871 be paid? It is overdue. Please pay into our new bank account no. 123-456789-001. My NRIC is S1234567D if you need to verify me.

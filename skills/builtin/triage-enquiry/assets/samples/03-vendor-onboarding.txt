@@ -1,0 +1,6 @@
+source: web
+sender: Priya Nair
+organisation: Sunrise Packaging Pte Ltd
+received_at: 2026-12-04T10:30:00+08:00
+---
+Hello, we'd like to register as a supplier for packaging materials. What documents do you need from us?
